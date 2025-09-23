@@ -1,0 +1,12 @@
+customization:
+  distribution_code_name: Weasel
+  distribution_version: 0.17.4
+  generator: "Rime::SwitcherSettings"
+  modified_time: "Tue Jun 24 18:59:45 2025"
+  rime_version: 1.13.1
+patch:
+  ascii_composer:
+    good_old_caps_lock: true
+    switch_key: {Caps_Lock: clear, Control_L: commit_code, Control_R: noop, Eisu_toggle: clear, Shift_L: noop, Shift_R: commit_text}
+  schema_list:
+    - {schema: double_pinyin}
