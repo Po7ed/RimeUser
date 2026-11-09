@@ -2,11 +2,18 @@ customization:
   distribution_code_name: Weasel
   distribution_version: 0.17.4
   generator: "Rime::SwitcherSettings"
-  modified_time: "Tue Jun 24 18:59:45 2025"
+  modified_time: "Sun Oct 18 13:16:19 2026"
   rime_version: 1.13.1
 patch:
   ascii_composer:
     good_old_caps_lock: true
-    switch_key: {Caps_Lock: clear, Control_L: commit_code, Control_R: noop, Eisu_toggle: clear, Shift_L: noop, Shift_R: commit_text}
+    switch_key: {Caps_Lock: clear, Control_L: clear, Control_R: noop, Eisu_toggle: clear, Shift_L: noop, Shift_R: noop}
   schema_list:
     - {schema: double_pinyin}
+  switcher:
+    caption: 【设置】
+    hotkeys:
+      - F4
+    fold_options: false            # 呼出时是否折叠，多方案时建议折叠 true ，一个方案建议展开 false
+  punctuator:
+  digit_separators: "."
